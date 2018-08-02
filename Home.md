@@ -1,1 +1,1 @@
-Welcome to the m3db wiki!
+Welcome to the M3 wiki!
